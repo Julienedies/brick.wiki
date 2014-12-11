@@ -9,9 +9,9 @@ brick是一个轻量级前端开发框架，主要用于提升前端页面开发
 1. 对代码类型进行划分，隔离。
 因为前端开发通常同时涉及html、css、js，通过对代码类型进行划分，以提高代码复用性及维护性。
 通常分为以下几种类型的代码：
-ctrl（控制器）类型代码，主要用于衔接dom操作及：
-service（服务）类型代码：主要用于封装纯js操作类型代码，会比较接近于mvc里m的概念；
-ddirective（指令）类型代码，通常封装操作dom的代码，譬如一个典型的标签页功能;
+*  ctrl（控制器）类型代码，主要用于衔接dom操作及：
+*   service（服务）类型代码：主要用于封装纯js操作类型代码，会比较接近于mvc里m的概念。复用程度高；
+*   directive（指令）类型代码，通常封装操作dom的代码，譬如一个典型的标签页功能。复用程度高;
 
 2. 尽量解耦js行为与css样式。
 虽然已经存在众多的UI组件，但是其使用便捷性及移植性并不好。
@@ -29,6 +29,7 @@ brick.services.reg('stocksModel', function(){
  return {
       get: function(id){
                /* 从服务器获取股票列表模型*/
+                return [];
        }
  };
 
@@ -36,14 +37,34 @@ brick.services.reg('stocksModel', function(){
 ```
 
 2. 控制器
-控制器本质就是一个函数。作用的话比较像mvc里的c。定义一个控制器的同时，也即声明了一个作用域对象。该作用域对象在控制器factory执行时作为形参scope被注入。使用<code>brick.controllers.reg</code>方法定义并注册一个控制器。控制器的定义需要必须的两个参数，控制器id，控制器Factory function，可选的控制器配置。例如：
+控制器本质就是一个函数。作用的话比较像mvc里的c。定义一个控制器的同时，也即声明了一个作用域对象。该作用域对象在控制器初始化时作为实参被注入，对应于形参scope。使用<code>brick.controllers.reg</code>方法定义并注册一个控制器。控制器的定义需要必须的两个参数，控制器id，控制器Factory function，可选的控制器配置。例如：
 ```javascript
 brick.controllers.reg('demoCtrl',function(scope, stocksModel){
 
 },{depend:['stocksModel']});
 ```
-以上的代码定义了一个id为demoCtrl的控制器，可选的第三个参数定义了该控制器依赖的服务。
+以上的代码定义了一个id为demoCtrl的控制器，可选的第三个参数声明了该控制器依赖的服务。声明的依赖服务会在控制器初始化时，紧接着scope作为实参被传入。
 
+
+3. 指令
+指令通常是操作dom的代码。但是是通过html属性的方式声明和绑定。
+
+其实html元素中有很多属性都可以理解成一个指令。譬如一个文本输入框的maxlength属性可以定义最大输入字符长度；有title属性的元素会在鼠标滑入的时候显示title属性包含的字符串；一个有href属性的链接被点击之后进入到href属性指向的新页面，这些统统可以理解为指令。只不过这些指令对应的行为是由浏览器实现的。
+
+在brick中，指令通过html属性的方式被声明。譬如以下代码定义了一个分页控件：
+```html
+                <div class="pagination"
+                     ic-pagination="companies"
+                     ic-pagination-rows="30"
+                     ic-pagination-total="32"
+                     ic-pagination-step="10" >
+                    <span class="prev" ic-role-pagination-prev>&lt;</span>
+                    <span class="ellipsis" ic-role-pagination-ellipsis>...</span>
+                    <span class="num" ic-role-pagination-num="{{}}">{{}}</span>
+                    <span class="next" ic-role-pagination-next>&gt;</span>
+                </div>
+```
+<a href="http://julienedies.github.io/brick/" target="_blank">查看效果</a>
 
 
 
