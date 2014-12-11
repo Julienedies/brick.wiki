@@ -19,16 +19,31 @@ ddirective（指令）类型代码，通常封装操作dom的代码，譬如一�
 brick一开始就考虑到这点，通过指令的形式（自定义html属性）提供基本的js行为，用户可以随意定义模板及样式；
 
 #相关概念
-1. 控制器
+
+1. 服务(service)
+服务通常是一个单例对象。用于封装特定的功能。例如对一个数据模型的增删改查。mvc里的v通常可以作为一个service存在。但service并不仅仅限于v。
+使用<code>brick.services.reg</code>方法注册service。一个service被注册之后，就可以通过依赖注入的方式，在声明对其依赖的控制器或其它服务中被使用。例如以下代码定义了一个名为stocksModel的服务：
+```javascript
+brick.services.reg('stocksModel', function(){
+
+ return {
+      get: function(id){
+               /* 从服务器获取股票列表模型*/
+       }
+ };
+
+});
+```
+
+2. 控制器
 控制器本质就是一个函数。作用的话比较像mvc里的c。定义一个控制器的同时，也即声明了一个作用域对象。该作用域对象在控制器factory执行时作为形参scope被注入。使用<code>brick.controllers.reg</code>方法定义并注册一个控制器。控制器的定义需要必须的两个参数，控制器id，控制器Factory function，可选的控制器配置。例如：
 ```javascript
-brick.controllers.reg('demoCtrl',function(scope, xxx){
+brick.controllers.reg('demoCtrl',function(scope, stocksModel){
 
-},{depend:['xxx']});
+},{depend:['stocksModel']});
 ```
 以上的代码定义了一个id为demoCtrl的控制器，可选的第三个参数定义了该控制器依赖的服务。
 
-2. 服务(service)
-服务通常是一个单例对象。用于封装提供特定的功能。例如对一个数据模型的增删改查。mvc里的v通常可以作为一个service存在。但service并不仅仅限于v。
-使用<code>brick.services.add</code>方法注册service
+
+
 
