@@ -36,7 +36,9 @@
         </div>
 ```
 以上html代码定义了一个名为list的模板，该模板被存储在brick中，可以通过brick.getTpl('list')取得。
+
 <a href="http://julienedies.github.io/brick/example/tpl.html" target="_blank">查看example</a>
+
 ##相关选项
 {{}} 所有双大括号里面的代码都会被转为js表达式；
 *  ic-skip       跳过，该dom元素不参与模板生成；
@@ -52,6 +54,7 @@
 *  ic-bind     为dom绑定text值
 *  ic-if-end   多个dom元素条件判断结束
 *  ic-for-end  多个dom元素循环结束 
+
 ##js接口
 js中使用模板
 ```javascript
