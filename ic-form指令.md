@@ -1,15 +1,48 @@
 ##使用
 ```html
-<h3 ic-tabs="a" ic-tab-select="span" ic-con-select="p">
-<span>标签1</span>
-<span>标签2</span>
-<span>标签3</span>
-</h3>
-<div ic-role-tabc="a">
-<p>内容1</p>
-<p>内容2</p>
-<p>内容3</p>
-</div>
+<div class="inline form" ic-ctrl="loginCtrl" ic-form="login">
+
+                    <div class="mt-15">
+                        <input type="text"
+                               class="input-text-md"
+                               placeholder="用户名/手机号码/电子邮箱"
+                               ic-role-field="id"
+                               ic-field-rule="id||phone||email"
+                               ic-field-err-tip="请输入有效的用户名/手机号码/电子邮箱"
+                               role="id">
+                        <p class="tip hl" ic-role-field-err-tip="id" role="tip"></p>
+                    </div>
+
+                    <div class="mt-10">
+                        <input type="password"
+                               placeholder="密码"
+                               class="input-text-md"
+                               ic-role-field="password"
+                               ic-field-rule="password"
+                               ic-field-err-tip="请输入正确的密码"
+                               role="password">
+                        <p class="tip hl" ic-role-field-err-tip="password" role="tip"></p>
+                    </div>
+
+                    <div class="hr" style="margin-top:-7px;">
+                        <label class="fl"><input type="checkbox"
+                                                 value="1"
+                                                 onclick="this.value=this.checked?1:0;"
+                                                 ic-role-field="remember"
+                                                 checked> 记住我</label>
+                        <a href="{#$account_url#}/user/reset" class="fc-y1 lg-36">忘记密码？</a>
+                    </div>
+                    <div class="mt-10">
+                        <button class="btn btn-1-1 btn-md-1-1"
+                                ic-role-submit="login"
+                                ic-submit-action="/user/dologin"
+                                ic-submit-method="post"
+                                ic-submit-before="before"
+                                ic-submit-on-done="done"
+                                ic-submit-on-failed="failed">登 录</button>
+                    </div>
+
+                </div>
 ```
 <a href="" target="_blank">example</a>
 ##相关选项
