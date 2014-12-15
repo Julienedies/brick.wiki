@@ -1,49 +1,69 @@
 ##使用
 ```html
-<h3 ic-tabs="a" ic-tab-select="span" ic-con-select="p">
-<span>标签1</span>
-<span>标签2</span>
-<span>标签3</span>
-</h3>
-<div ic-role-tabc="a">
-<p>内容1</p>
-<p>内容2</p>
-<p>内容3</p>
-</div>
+        <div>
+            <table>
+                <thead>
+                <tr>
+                    <th>公司名称</th>
+                    <th>公司代码</th>
+                    <th>最新股价</th>
+                    <th>最新涨跌幅</th>
+                    <th>七天涨跌幅</th>
+                    <th>同业排名</th>
+                </tr>
+                </thead>
+
+                <tbody ic-tpl="list">
+                <tr ic-for="i, v in model" ic-for-init="company=v.company">
+                    <td>
+                        <a ic-href="/stock/profile/{{company.code}}" target="_blank" ic-bind="company.abbrSzh"></a>
+                    </td>
+                    <td>
+                        <a ic-href="/stock/profile/{{company.code}}" target="_blank" ic-bind="company.code"></a>
+                    </td>
+                    <td ic-bind="v.closePrice">37.40</td>
+
+                    <td ic-class="fc-{{v.changeRatio<0?'down':'up'}}">
+                        <span ic-bind="v.changeRatio.toFixed(2)">+0.01</span>%
+                    </td>
+                    <td ic-class="hc fc-{{v.changeRatio7<0?'down':'up'}}">
+                        <span ic-bind="v.changeRatio7.toFixed(2)">+0.01</span>%
+                    </td>
+                    <td ic-bind="++i">2,349,345M</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
 ```
-<a href="http://julienedies.github.io/brick/example/scene" target="_blank">查看example</a>
+以上html代码定义了一个名为list的模板，该模板被存储在brick中，可以通过brick.getTpl('list')取得。
+<a href="http://julienedies.github.io/brick/example/tpl.html" target="_blank">查看example</a>
 ##相关选项
-*  ic-tab-select    @ jQuery选择符  #定义标签项；
-*  ic-con-select   @ jQuery选择符  #定义标签项对应的内容块；
-*  ic-tab-active   @布尔值  #控制默认激活标签项，默认为第一个标签项；
-*  ic-tab-disabled  @布尔值   #控制标签项是否可用；
-
-##相关dom元素选项
-*  ic-role-tab   定义标签页选项；#如果有定义ic-tab-select选项，则可省略；
-*  ic-role-tabc 定义标签页内容块的容器，其值会对应到 
-*  ic-role-con  定义标签页内容块；#如果有定义ic-con-select选项，则可省略；
-*  ic-role-tab 定义一个元素为标签项
-
+{{}} 所有双大括号里面的代码都会被转为js表达式；
+*  ic-skip       跳过，该dom元素不参与模板生成；
+*  ic-init       初始化，
+*  ic-for        循环，用于单个dom元素循环；
+*  ic-for-start  循环开始，用于多个dom元素循环；
+*  ic-for-init   循环初始化
+*  ic-if        对单个dom元素进行条件判断
+*  ic-else-if  或者另外一个条件
+*  ic-if-start  多个dom元素条件判断
+*  ic-if-init  
+*  ic-else     或者
+*  ic-bind     为dom绑定text值
+*  ic-if-end   多个dom元素条件判断结束
+*  ic-for-end  多个dom元素循环结束 
 ##js接口
-根据不同的配置选项，可以调整标签页widget的行为。
+js中使用模板
 ```javascript
-$('[ic-tabs=a]').icTabs({active:1});
+var tpl = brick.getTpl('list');  //取得模板
+var html = tpl({model:{...}});   //传入数据模型进行渲染
+$('[ic-tpl=list]').html(html);   //更新html
 ```
-以上代码会激活第二个标签项，即‘内容2’会显示出来。
-
 ##事件
-每当标签项发生改变，会触发ic-tabs.change事件。
-```javascript
-$('[ic-tabs=a]').on('ic-tabs.change',function(e, msg){
-       //当前激活的标签
-       var activeTab = msg.activeTab;
-      console.log('ic-tabs.chage event');
-
-});
-```
+无。
 
 ##样式
-被激活的标签项dom默认会被添加active类；
+无。
 
 
 
