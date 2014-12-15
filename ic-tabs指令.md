@@ -22,13 +22,13 @@
 *  ic-role-tab   定义标签页选项；#如果有定义ic-tab-select选项，则可省略；
 *  ic-role-tabc 定义标签页内容块的容器，其值会对应到 
 *  ic-role-con  定义标签页内容块；#如果有定义ic-con-select选项，则可省略；
-
-*  
 *  ic-role-tab 定义一个元素为标签项
 
 ##js接口
 根据不同的配置选项，可以调整标签页widget的行为。
+```javascript
 $('[ic-tabs=a]').icTabs({active:1});
+```
 以上代码会激活第二个标签项，即‘内容2’会显示出来。
 
 ##事件
