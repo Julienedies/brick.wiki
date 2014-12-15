@@ -9,7 +9,7 @@
 <p>内容1</p>
 <p>内容2</p>
 <p>内容3</p>
-<div>
+</div>
 ```
 ##相关选项
 *  ic-tab-select    @ jQuery选择符  #定义标签项；
