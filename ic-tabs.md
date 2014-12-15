@@ -11,6 +11,7 @@
 <p>内容3</p>
 </div>
 ```
+<a href="" target="_blank">example</a>
 ##相关选项
 *  ic-tab-select    @ jQuery选择符  #定义标签项；
 *  ic-con-select   @ jQuery选择符  #定义标签项对应的内容块；
@@ -40,3 +41,6 @@ $('[ic-tabs=a]').on('ic-tabs.change',function(e, msg){
 
 });
 ```
+
+##样式
+被激活的标签项dom默认会被添加active类；
