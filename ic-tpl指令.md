@@ -37,7 +37,7 @@
 ```
 以上html代码定义了一个名为list的模板，该模板被存储在brick中，可以通过brick.getTpl('list')取得。
 
-<a href="http://julienedies.github.io/brick/example/tpl.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/static/example/tpl.html" target="_blank">查看example</a>
 
 ##相关选项
 {{}} 所有双大括号里面的代码都会被转为js表达式；
