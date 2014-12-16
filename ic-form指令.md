@@ -44,36 +44,42 @@
 
                 </div>
 ```
-<a href="" target="_blank">example</a>
+<a href="http://julienedies.github.io/brick/static/html/example/form.html" target="_blank">查看example</a>
+
 ##相关选项
-*  ic-tab-select    @ jQuery选择符  #定义标签项；
-*  ic-con-select   @ jQuery选择符  #定义标签项对应的内容块；
-*  ic-tab-active   @布尔值  #控制默认激活标签项，默认为第一个标签项；
-*  ic-tab-disabled  @布尔值   #控制标签项是否可用；
+ic-form @定义了一个dom元素为表单widget容器。
 
 ##相关dom元素选项
-*  ic-role-tab   定义标签页选项；#如果有定义ic-tab-select选项，则可省略；
-*  ic-role-tabc 定义标签页内容块的容器，其值会对应到 
-*  ic-role-con  定义标签页内容块；#如果有定义ic-con-select选项，则可省略；
-*  ic-role-tab 定义一个元素为标签项
+*  ic-role-field @定义了该dom元素为一个表单字段，
+*  ic-field-rule @定义了表单字段的验证规则。可选的值有预设的关键字，正则，函数调用。
+*  ic-field-err-tip @定义了表单字段验证失败提示文字
+
+*  ic-role-field-err-tip  @定义了该dom元素为错误提示容器。当验证失败的时候，会显示表单字段验证失败提示文字。
+
+*  ic-role-submit @定义了该dom元素为表单提交按钮。
+*  ic-submit-action @定义了表单提交按钮的动作。可以是服务url地址，例如<code>ic-submit-action="/user/login"</code>或者是一个回调函数，例如<code>ic-submit-action="login()"</code>
+*  ic-submit-method @定义了ajax表单提交的类型，如’post，get，put，delete..';默认为post。可以通过brick.config方法定义全局默认提交类型。
+*  ic-submit-data-type @定义了ajax接受的响应数据类型。默认为JSON，可以通过brick.config方法修改默认值。
+*  ic-submit-before @定义了ajax提交前的回调函数。可选。
+*  ic-submit-on-done @定义了ajax提交成功回调函数。
+*  ic-submit-on-failed @定义了ajax提交失败回调函数。
+*  ic-submit-on-always @定义了ajax提交完成后的回调函数，无论ajax成功或失败。
+
+*  ic-role-loading @定义了该dom元素为loading提示。
 
 ##js接口
-根据不同的配置选项，可以调整标签页widget的行为。
+有[ic-role-submit]属性的元素会有一个icVerify方法，用于表单字段校验。
+校验通过返回1，失败返回0；
 ```javascript
-$('[ic-tabs=a]').icTabs({active:1});
+var isOk = $('[ic-role-submit=login]').icVerify();
 ```
-以上代码会激活第二个标签项，即‘内容2’会显示出来。
+
 
 ##事件
-每当标签项发生改变，会触发ic-tabs.change事件。
+当一个表单字段验证通过之后，会触发‘ic-form.
 ```javascript
-$('[ic-tabs=a]').on('ic-tabs.change',function(e, msg){
-       //当前激活的标签
-       var activeTab = msg.activeTab;
-      console.log('ic-tabs.chage event');
 
-});
 ```
 
 ##样式
-被激活的标签项dom默认会被添加active类；
+有ic-role-field-err-tip属性的dom元素会在相关的表单字段验证失败后添加error类。
