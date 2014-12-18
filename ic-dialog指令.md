@@ -1,6 +1,6 @@
 ##使用
 ```html
-<button class="btn btn-md" ic-dialog-hrer="a">点击弹出对话框</button>
+<button class="btn btn-md" ic-dialog-href="a">点击弹出对话框</button>
 <div class="dialog" ic-dialog="a" style="width:480px;">
     <button class="btn btn-close icon icon-x-black" ic-role-dialog-close></button>
     <br/>
@@ -19,7 +19,7 @@
 无。
 
 ##相关dom元素选项
-*  ic-dialog-hrer - 所属dom元素点击后会打开相对应的dialog。
+*  ic-dialog-href - 所属dom元素点击后会打开相对应的dialog。
 *  ic-role-dialog-close - 所属dom元素为dialog关闭按钮。
 *  ic-role-dialog-confirm - 定义所属dom元素为dialog确认按钮。
 *  ic-role-dialog-cancel - 定义所属dom元素为dialog取消按钮。
