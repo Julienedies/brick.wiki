@@ -1,7 +1,7 @@
 ##使用
 ```html
 <button class="btn btn-md" ic-dialog-hrer="a">点击弹出对话框</button>
-<div class="dialog" ic-dialog="a" style="width:480px;overflow: hidden;">
+<div class="dialog" ic-dialog="a" style="width:480px;">
     <button class="btn btn-close icon icon-x-black" ic-role-dialog-close></button>
     <br/>
     <br/>
