@@ -26,7 +26,7 @@
 
 ##js接口
 ```javascript
-//opt可选，没有opt的情况或opt==true，dialog会显示；opt==false，dialog关闭
+//opt可选；opt未定义或opt==true，dialog会显示；opt==false，dialog关闭
 $('[ic-dialog=a]').icDialog(opt);
 ```
 
