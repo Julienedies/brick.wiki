@@ -30,11 +30,14 @@
 
 ##相关选项
 *  ic-type-ahead - 所属dom元素绑定输入提示行为。
+*  ic-source-ajax - 定义ajax数据源url。
+*  ic-source  - 定义本地数据源。
 
 ##相关dom元素选项
 *  ic-role-list  - 定义所属dom元素为提示列表
 *  ic-tpl="topSearch"  - 定义提示列表模板
 *  ic-role-type-item  - 定义所属dom元素为输入提示项
+*  ic-on-type-complete - 定义输入完成回调函数
 
 ##js接口
 无。
