@@ -1,6 +1,6 @@
 ##使用
 ```html
-       <div class="lgp-2" style="line-height: 1.5;">
+<div class="lgp-2" style="line-height: 1.5;">
     <i class="btn icon icon-search"></i>
     <input type="text"
            placeholder="公司搜索"
