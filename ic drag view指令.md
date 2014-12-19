@@ -13,8 +13,8 @@
 
 ##相关dom元素选项
 *  ic-drag-view - 定义所属dom元素为拖动窗口。
-*  ic-role-drag-handle - 定义所属dom元素为拖动手柄。
-
+*  ic-role-drag-handle - 定义所属dom元素为可拖动元素。
+*  ps:只有ic-role-drag-handle元素长或宽溢出ic-drag-view元素，ic-role-drag-handle元素才能够被拖动。
 ##js接口
 无。
 
