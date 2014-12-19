@@ -29,15 +29,25 @@
 <a href="http://julienedies.github.io/brick/static/example/typeAhead.html" target="_blank">查看example</a>
 
 ##相关选项
-
+*  ic-type-ahead - 所属dom元素绑定输入提示行为。
 
 ##相关dom元素选项
-无。
+*  ic-role-list  - 定义所属dom元素为提示列表
+*  ic-tpl="topSearch"  - 定义提示列表模板
+*  ic-role-type-item  - 定义所属dom元素为输入提示项
 
 ##js接口
-
+无。
 
 ##事件
+选择一项提示之后会触发type.complate事件。
+```javascript
+$('[ic-type-ahead]').on('type.complate', function(e, msg){
+    //msg => 对应提示列表里的某一项。
+    console.log(msg);
+});
 
+```
 
 ##样式
+可以通过方向键在提示列表里进行选择。选中的项会添加active类。
