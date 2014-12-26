@@ -16,7 +16,7 @@
 <a href="http://julienedies.github.io/brick/static/example/dialog.html" target="_blank">查看example</a>
 
 ##相关选项
-无。
+*  ic-dialog - 定义所属dom元素为一个dialog。
 
 ##相关dom元素选项
 *  ic-dialog-href - 定义所属dom元素点击后会打开相对应的dialog。
