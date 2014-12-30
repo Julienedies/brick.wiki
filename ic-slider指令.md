@@ -1,6 +1,6 @@
 ##使用
 ```html
-    <div style="width:560px;height: 350px;" class="inline v-top" ic-slider="a" ic-slider-interval="4000">
+    <div style="width:560px;height: 350px;" ic-slider="a" ic-slider-interval="4000">
     <ul ic-role-slider-view>
         <li ic-role-slider-item>
             <a href="#3">
@@ -45,7 +45,8 @@
 <a href="http://julienedies.github.io/brick/static/example/slider.html" target="_blank">查看example</a>
 
 ##相关选项
-* ic-slider-interval  - 定义slider自动切换间隔。如果没有定义此选项，则slider不会自动切换。
+*  ic-slider-interval  - 定义slider自动切换间隔。如果没有定义此选项，则slider不会自动切换。
+*  ic-slider-direction  - 定义slider切换方向，可选，设为1，则slider切换方向为上下切换。
 
 ##相关dom元素选项
 *  ic-role-slider-view - 定义所属dom元素为slide视图容器。
