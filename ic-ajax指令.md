@@ -1,6 +1,6 @@
 ##使用
 ```html
-<div>
+<div ic-ctrl="mainCtrl">
      <button class="btn icon icon-add" 
              data-code="600837_SH_EQ"
              ic-ajax
