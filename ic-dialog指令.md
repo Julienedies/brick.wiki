@@ -16,13 +16,13 @@
 <a href="http://julienedies.github.io/brick/static/example/dialog.html" target="_blank">查看example</a>
 
 ##相关选项
-*  ic-dialog - 定义所属dom元素为一个dialog。
+*  ic-dialog   #定义所属dom元素为一个dialog。
 
 ##相关dom元素选项
-*  ic-dialog-href - 定义所属dom元素点击后会打开相对应的dialog。
-*  ic-role-dialog-close - 定义所属dom元素为dialog关闭按钮。
-*  ic-role-dialog-confirm - 定义所属dom元素为dialog确认按钮。
-*  ic-role-dialog-cancel - 定义所属dom元素为dialog取消按钮。
+*  ic-dialog-href   #定义所属dom元素点击后会打开相对应的dialog。
+*  ic-role-dialog-close  #定义所属dom元素为dialog关闭按钮。
+*  ic-role-dialog-confirm   #定义所属dom元素为dialog确认按钮。
+*  ic-role-dialog-cancel   #定义所属dom元素为dialog取消按钮。
 
 ##js接口
 ```javascript
