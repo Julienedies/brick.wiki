@@ -76,7 +76,7 @@ var isOk = $('[ic-role-submit=login]').icVerify();
 
 
 ##事件
-当一个表单字段验证通过之后，会触发‘ic-form.
+
 ```javascript
 
 ```
