@@ -42,7 +42,7 @@
     </ol>
 </div>
 ```
-<a href="http://julienedies.github.io/brick/static/example/slider.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/slider.html" target="_blank">查看example</a>
 
 ##相关选项
 *  ic-slider-interval  - 定义slider自动切换间隔。如果没有定义此选项，则slider不会自动切换。
