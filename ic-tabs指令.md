@@ -11,7 +11,7 @@
 <p>内容3</p>
 </div>
 ```
-<a href="http://julienedies.github.io/brick/static/example/tabs.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/tabs.html" target="_blank">查看example</a>
 ##相关选项
 *  ic-tab-select    @ jQuery选择符  #定义标签项；
 *  ic-con-select   @ jQuery选择符  #定义标签项对应的内容块；
