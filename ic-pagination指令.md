@@ -12,7 +12,7 @@
             <span class="next" ic-role-pagination-next>&gt;</span>
         </div>
 ```
-<a href="http://julienedies.github.io/brick/static/example/pagination.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/pagination.html" target="_blank">查看example</a>
 
 ##相关选项
 *   ic-pagination @定义所属dom元素为分页组件
