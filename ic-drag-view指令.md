@@ -6,7 +6,7 @@
     </div>
 </div>
 ```
-<a href="http://julienedies.github.io/brick/static/example/dragView.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/dragView.html" target="_blank">查看example</a>
 
 ##相关选项
 无。
