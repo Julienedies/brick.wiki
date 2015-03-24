@@ -11,7 +11,7 @@
      <span>添加到我的个人中心</span>
  </div>
 ```
-<a href="http://julienedies.github.io/brick/static/example/ajax.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/ajax.html" target="_blank">查看example</a>
 
 ##相关选项
 * ic-ajax #为该dom元素绑定ajax行为，默认通过click事件触发；
