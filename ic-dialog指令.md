@@ -13,7 +13,7 @@
 </div>
 
 ```
-<a href="http://julienedies.github.io/brick/static/example/dialog.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/dialog.html" target="_blank">查看example</a>
 
 ##相关选项
 *  ic-dialog   #定义所属dom元素为一个dialog，绑定相关dialog行为。
