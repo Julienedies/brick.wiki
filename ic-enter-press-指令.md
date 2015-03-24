@@ -6,7 +6,7 @@
 <a href="http://julienedies.github.io/brick/public/example/enterPress.html" target="_blank">查看example</a>
 
 ##相关选项
-*  ic-enter-press    # 为所属dom元素添加回车键按下回调函数；
+*  ic-enter-press    #为所属dom元素添加回车键按下回调函数；
 
 ##相关dom元素选项
 无。
