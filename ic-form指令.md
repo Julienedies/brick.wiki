@@ -44,7 +44,7 @@
 
                 </div>
 ```
-<a href="http://julienedies.github.io/brick/static/example/form.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/form.html" target="_blank">查看example</a>
 
 ##相关选项
 ic-form @定义了一个dom元素为表单widget容器。
