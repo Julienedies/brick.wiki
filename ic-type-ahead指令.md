@@ -24,7 +24,7 @@
 </div>
 
 ```
-<a href="http://julienedies.github.io/brick/static/example/typeAhead.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/typeAhead.html" target="_blank">查看example</a>
 
 ##相关选项
 *  ic-type-ahead - 所属dom元素绑定输入提示行为。
