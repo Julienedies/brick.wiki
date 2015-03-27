@@ -11,14 +11,14 @@
     </ul>
 </div>
 ```
-<a href="http://julienedies.github.io/brick/static/example/dropdown.html" target="_blank">查看example</a>
+<a href="http://julienedies.github.io/brick/public/example/dropdown.html" target="_blank">查看example</a>
 
 ##相关选项
 无。
 
 ##相关dom元素选项
-*   ic-role-dropdown-toggle - 定义所属dom元素为触发按钮
-*   ic-role-dropdown-menu - 定义所属dom元素为下拉菜单
+*   ic-role-dropdown-toggle #定义所属dom元素为触发按钮
+*   ic-role-dropdown-menu #定义所属dom元素为下拉菜单
 
 ##js接口
 无。
@@ -27,4 +27,4 @@
 无。
 
 ##样式
-wu。
+无。
