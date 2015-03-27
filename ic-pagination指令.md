@@ -24,12 +24,12 @@
 *   ic-source-ajax @用于定义从服务器获取分页数据的url地址。
 
 ##相关dom元素选项
-*   ic-role-pagination-prev属性表示所属元素为prev按钮；
-*   ic-role-pagination-next属性表示所属元素为next按钮；
-*   ic-role-pagination-ellipsis属性表示所属元素为分隔符;
-*   ic-role-pagination-num属性表示所属元素为页码按钮，其中的{{}}占位符会被替换为具体的页码数;
+*   ic-role-pagination-prev # 属性表示所属元素为prev按钮；
+*   ic-role-pagination-next # 属性表示所属元素为next按钮；
+*   ic-role-pagination-ellipsis # 属性表示所属元素为分隔符;
+*   ic-role-pagination-num # 属性表示所属元素为页码按钮，其中的{{}}占位符会被替换为具体的页码数;
+*  ic-role-pagination-page #定义所属dom元素的直接子元素要做分页处理。
 
-*  ic-role-pagination-page @定义所属dom元素的直接子元素要做分页处理。
 ##js接口
 无。
 
