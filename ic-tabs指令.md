@@ -14,15 +14,15 @@
 <a href="http://julienedies.github.io/brick/public/example/tabs.html" target="_blank">查看example</a>
 ##相关选项
 *  ic-tab-select    @ jQuery选择符  #定义标签项；
-*  ic-con-select   @ jQuery选择符  #定义标签项对应的内容块；
-*  ic-tab-active   @布尔值  #控制默认激活标签项，默认为第一个标签项；
+*  ic-con-select    @ jQuery选择符  #定义标签项对应的内容块；
+*  ic-tab-active    @布尔值  #控制默认激活标签项，默认为第一个标签项；
 *  ic-tab-disabled  @布尔值   #控制标签项是否可用；
 
 ##相关dom元素选项
-*  ic-role-tab   定义标签页选项；#如果有定义ic-tab-select选项，则可省略；
-*  ic-role-tabc 定义标签页内容块的容器，其值会对应到 
-*  ic-role-con  定义标签页内容块；#如果有定义ic-con-select选项，则可省略；
-*  ic-role-tab  定义一个元素为标签项
+*  ic-role-tab    # 定义标签页选项；#如果有定义ic-tab-select选项，则可省略；
+*  ic-role-tabc   # 定义标签页内容块的容器，其值会对应到 
+*  ic-role-con    # 定义标签页内容块；#如果有定义ic-con-select选项，则可省略；
+*  ic-role-tab    # 定义一个元素为标签项
 
 ##js接口
 根据不同的配置选项，可以调整标签页widget的行为。
