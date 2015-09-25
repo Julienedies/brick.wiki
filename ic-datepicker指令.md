@@ -49,29 +49,37 @@
 ```
 <a href="http://julienedies.github.io/brick/public/example/datepicker.html" target="_blank">查看example</a>
 
+##依赖
+require moment.js (https://github.com/moment/moment/)
+
 ##相关选项
-*  ic-type-ahead - 所属dom元素绑定输入提示行为。
-*  ic-source-ajax - 定义ajax数据源url。
-*  ic-source  - 定义本地数据源。
+ * ic-date-picker  #定义一个dom元素为日期选择器
+ * ic-date-now     #定义当前日期，通常有server端提供，如果未提供则为浏览器端当前日期
+ * ic-date-default="2015-08-31" #默认选中日期，多个以,或空格分隔
+ * ic-date-format   #定义日期格式化格式,默认为YYYY-MM-DD，格式定义详见moment库
+ * ic-date-multiple="true" #是否多选
+ * ic-date-week-start #定义周一到周日的排列顺序，1-7 分别对应周一到周日
+ * ic-date-on-render  #自定义render函数，接受一个日期模型对象作为参数，改日期对象封装了相关的日期数据，开发者根据需要渲染成合适的html
+
 
 ##相关dom元素选项
-*  ic-role-list  - 定义所属dom元素为提示列表
-*  ic-tpl="topSearch"  - 定义提示列表模板
-*  ic-role-type-item  - 定义所属dom元素为输入提示项，其值会在选中后显示在输入框内。
-*  ic-on-type-complete - 定义输入完成回调函数
+ * ic-date-prev-m  #定义一个dom元素为显示上月按钮，如果有disabled属性，则无效
+ * ic-date-next-m  #定义一个dom元素为显示下月按钮，如果有disabled属性，则无效
+ * ic-date         #定义一个dom元素为日期选择cell，通过ic-date-enabled属性使其可用
 
 ##js接口
-无。
+$('[ic-date-picker]').icDatePicker('render', vm); //渲染模板，vm是经过自定义onrender函数处理过的日期数据
+$('[ic-date-picker]').icDatePicker('recover');   //恢复到上个月
 
 ##事件
-选择一项提示之后会触发type.complate事件。
+选择一个日期后会触发ic-date-picker.change事件。
 ```javascript
-$('[ic-type-ahead]').on('type.complate', function(e, msg){
-    //msg => 对应提示列表里的某一项。
+$('[ic-date-picker]').on('ic-date-picker.change', function(e, msg){
+    //msg => 选中的日期列表。
     console.log(msg);
 });
 
 ```
 
 ##样式
-可以通过方向键在提示列表里进行选择。选中的项会添加active类。
+选中的日期项会添加selected类。
