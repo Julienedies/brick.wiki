@@ -42,6 +42,7 @@
 
 
 ##js接口
+
 ```javascript
 brick.view.to('2); //转到特定视图
 brick.view.back(); //视图返回
