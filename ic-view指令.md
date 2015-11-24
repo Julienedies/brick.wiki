@@ -42,8 +42,10 @@
 
 
 ##js接口
+```javascript
 brick.view.to('2); //转到特定视图
 brick.view.back(); //视图返回
+```
 
 ##事件
 转到一个视图会触发ic-view.active事件。
