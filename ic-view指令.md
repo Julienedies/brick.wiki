@@ -48,7 +48,7 @@
 ```javascript
 brick.view.to('2'); //转到特定视图
 brick.view.back(); //视图返回
-```
+brick.set('view.bindURL', true); //设定视图切换是否与页面url关联(未完成)
 
 ##事件
 转到一个视图会触发ic-view.active事件。
