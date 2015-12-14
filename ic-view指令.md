@@ -28,9 +28,9 @@
 </div>
 ```
 <a href="http://julienedies.github.io/brick/public/example/view.html" target="_blank">查看example</a>
-<br/>
-[源码](https://github.com/Julienedies/brick/blob/master/src/extend/transition.js)
 
+##源码
+[https://github.com/Julienedies/brick/blob/master/src/extend/transition.js](https://github.com/Julienedies/brick/blob/master/src/extend/transition.js)
 ##依赖
 转场动画使用css3类库[https://github.com/h5bp/Effeckt.css](https://github.com/h5bp/Effeckt.css)实现
 
