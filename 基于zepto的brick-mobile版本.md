@@ -1,1 +1,0 @@
-zepto.brick.mobile.js是基于zepto而不是jQuery实现的mobile版本。主要用于mobile开发。
