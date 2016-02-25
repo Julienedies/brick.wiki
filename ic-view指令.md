@@ -51,7 +51,7 @@ brick.view.back(); //返回上个视图
 brick.set('view.bindURL', true); //设定视图切换是否与页面url关联(未完成)
 brick.view.$current;  //返回当前激活视图关联的Jquery对象
 brick.view.current(); //返回当前激活视图的name
-
+```
 ##事件
 转到一个视图会触发ic-view.active事件。
 ```javascript
