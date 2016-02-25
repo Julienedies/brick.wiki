@@ -40,7 +40,7 @@
 *  ic-active  - 默认激活视图。
 
 ##相关dom元素选项
-*  ic-view-stage  - 视图容器，可选，主要是用于3d动画
+*  ic-view-stage  - 可选，定义dom为ic-view元素容器，主要用于实现3d动画效果。
 
 
 ##js接口
