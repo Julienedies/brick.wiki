@@ -63,4 +63,4 @@ $('[ic-view=2]').on('ic-view.active', function(e, msg){
 ```
 
 ##样式
-无.
+相关css：[https://github.com/Julienedies/brick/blob/master/css/ic-view.scss](https://github.com/Julienedies/brick/blob/master/css/ic-view.scss)
