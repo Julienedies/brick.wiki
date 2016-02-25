@@ -35,7 +35,7 @@
 转场动画使用css3类库[https://github.com/h5bp/Effeckt.css](https://github.com/h5bp/Effeckt.css)实现
 
 ##相关选项
-*  ic-view - 所属dom元素定义为一个视图，添加转场动画行为及样式。
+*  ic-view - 定义所属dom元素为一个视图，添加转场动画行为及样式。值为视图id，必须提供，同时应该保持唯一性。
 *  ic-view-ani-id - 可选，定义转场动画id，(1-67,可选),大于67，则为随机动画；无定义，默认为9；```可以通过brick.config.set('view.aniId',39)```设置默认动画
 *  ic-active  - 默认激活视图。
 
