@@ -62,6 +62,8 @@
 ##js接口
 js中使用模板
 ```javascript
+$('[ic-tpl=a]').icRender({v:1}); //jquery 接口, 可选的模板名和回调函数
+$('#demo2').icRender('a', {v:1}, function(){ console.info(this,arguments);}); 
 var tpl = brick.getTpl('list');  //取得模板
 var html = tpl({model:{...}});   //传入数据模型进行渲染
 $('[ic-tpl=list]').html(html);   //更新html
