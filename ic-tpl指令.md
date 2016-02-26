@@ -57,6 +57,7 @@
 *  ic-if-end   多个dom元素条件判断结束
 *  ic-for-end  多个dom元素循环结束 
 *  ic-(checked|disabled)  根据表达式的值判断是否输出checked或disabled属性。 
+*  ic-has-[prop] 根据表达式的值判断是否输出prop属性。 
 
 ##js接口
 js中使用模板
