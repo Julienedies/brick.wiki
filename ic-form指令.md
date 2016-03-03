@@ -1,48 +1,84 @@
 ##使用
 ```html
-<div class="inline form" ic-ctrl="loginCtrl" ic-form="login">
+<section ic-ctrl="loginCtrl">
 
-                    <div class="mt-15">
+            <form action="#" method="post" target="_top" class="hc form" ic-form="login">
+
+                <div class="inline hl">
+                    <div ic-form-field-container="id" class="mt-15">
                         <input type="text"
+                               name="id"
                                class="input-text-md"
                                placeholder="用户名/手机号码/电子邮箱"
                                ic-form-field="id"
                                ic-field-rule="id||phone||email"
-                               ic-field-err-tip="请输入有效的用户名/手机号码/电子邮箱"
-                               role="id">
-                        <p class="tip hl" ic-field-err-tip="id" role="tip"></p>
+                               ic-field-err-tip="请输入有效的用户名/手机号码/电子邮箱."
+                                />
+
+                        <p class="tip" ic-role-field-err-tip="id">用户名长度大于5</p>
                     </div>
 
-                    <div class="mt-10">
+                    <div class="mt-15">
                         <input type="password"
-                               placeholder="密码"
+                               name="password"
                                class="input-text-md"
+                               placeholder="密码"
                                ic-form-field="password"
                                ic-field-rule="password"
-                               ic-field-err-tip="请输入正确的密码"
-                               role="password">
-                        <p class="tip hl" ic-field-err-tip="password" role="tip"></p>
+                               ic-field-err-tip="请输入正确的密码，密码长度大于5"
+                               role="">
+
+                        <p class="tip" ic-form-field-err-tip="password">密码长度大于5</p>
                     </div>
 
-                    <div class="hr" style="margin-top:-7px;">
-                        <label class="fl"><input type="checkbox"
-                                                 value="1"
-                                                 onclick="this.value=this.checked?1:0;"
-                                                 ic-form-field="remember"
-                                                 checked> 记住我</label>
-                        <a href="{#$account_url#}/user/reset" class="fc-y1 lg-36">忘记密码？</a>
+                    <div class="mt-15">
+                        <input type="text"
+                               class="input-text-md"
+                               placeholder="请输入5位数字"
+                               ic-form-field="code"
+                               ic-field-rule="code"
+                               ic-field-err-tip="占位符显示的是错误的，请输入6位数字."
+                                />
+
+                        <p class="tip" ic-form-field-err-tip="code">请在占位符显示的数字基础上加1.</p>
                     </div>
+
+                    <div class="mt-15">
+                        <input type="text"
+                               class="input-text-md"
+                               placeholder="请输入js"
+                               ic-form-field="f"
+                               ic-field-rule="f"
+                               ic-field-err-tip="请输入js."
+                                />
+                    </div>
+
                     <div class="mt-10">
-                        <button class="btn btn-1-1 btn-md-1-1"
+                        <label><input type="checkbox"
+                                      name="remember"
+                                      value="1"
+                                      onclick="this.value=this.checked?1:0;"
+                                      ic-form-field="remember"
+                                      checked> 记住我</label>
+                    </div>
+
+                    <div class="mt-10">
+                        <button type="button"
+                                class="btn btn-1-1 btn-md-1-1"
                                 ic-form-submit="login"
-                                ic-submit-action="/user/dologin"
-                                ic-submit-method="post"
+                                ic-submit-action="http://www.baidu.com"
+                                ic-submit-method="get"
                                 ic-submit-before="before"
                                 ic-submit-on-done="done"
-                                ic-submit-on-failed="failed">登 录</button>
+                                ic-submit-on-fail="failed"
+                                ic-submit-on-always="always">点击测试提交
+                        </button>
                     </div>
 
                 </div>
+            </form>
+
+        </section>
 ```
 <a href="http://julienedies.github.io/brick/public/example/form.html" target="_blank">查看example</a>
 
@@ -51,7 +87,7 @@ ic-form @定义了一个dom元素为表单widget容器。
 
 ##相关dom元素选项
 *  ic-form-field @定义了该dom元素为一个表单字段。
-*  ic-field-rule @定义了表单字段的验证规则。可选的值有预设的关键字，正则，函数调用。
+*  ic-field-rule @定义了表单字段的验证规则。可选的值有预设的关键字，正则，函数调用,并且可以使用||和&&语法。
 *  ic-field-err-tip @定义了表单字段验证失败提示文字
 
 *  ic-form-field-container @可选，定义了一个表单字段容器，子表单字段验证失败的情况下，会添加一个error类。
@@ -76,6 +112,8 @@ ic-form @定义了一个dom元素为表单widget容器。
 校验通过返回1，失败返回0；
 ```javascript
 var isOk = $('[ic-form-submit=login]').icVerify();
+//自定义验证规则
+brick.config.set('ic-form.rule', {a:/\d{6}});
 ```
 
 
