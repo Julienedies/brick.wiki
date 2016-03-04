@@ -122,6 +122,14 @@ brick.set('ic-form.rule',{
                return '提示：必须输入js';
            }
     });
+
+//通过覆盖以下两个jQuery扩展实现自定义loading显示
+$.fn.icSetLoading = function(){
+    //实现代码
+}
+$.fn.icClearLoading = function(){
+    //实现代码
+}
 ```
 
 
