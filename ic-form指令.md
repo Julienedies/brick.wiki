@@ -98,22 +98,30 @@ ic-form @定义了一个dom元素为表单widget容器。
 
 *  ic-form-submit @定义了该dom元素为表单提交按钮。
 *  ic-submit-action @定义了表单提交按钮的动作。可以是服务url地址，例如<code>ic-submit-action="/user/login"</code>或者是一个回调函数，例如<code>ic-submit-action="login()"</code>
-*  ic-submit-method @定义了ajax表单提交的类型，如’post，get，put，delete..';默认为post。可以通过brick.config方法定义全局默认提交类型。
-*  ic-submit-data-type @定义了ajax接受的响应数据类型。默认为JSON，可以通过brick.config方法修改默认值。
+*  ic-submit-method @定义了ajax表单提交的类型，如’post，get，put，delete..';默认为post。可以通过brick.set方法定义全局默认提交类型。
+*  ic-submit-data-type @定义了ajax接受的响应数据类型。默认为JSON，可以通过brick.set方法修改默认值。
 *  ic-submit-before @定义了ajax提交前的回调函数。所有表单字段封装成的对象会做为参数传入。该函数返回false，会中止ajax提交。可选。
 *  ic-submit-on-done @定义了ajax提交成功回调函数。
 *  ic-submit-on-fail @定义了ajax提交失败回调函数。
 *  ic-submit-on-always @定义了ajax提交完成后的回调函数，无论ajax成功或失败。
 
-*  ic-role-loading @定义了该dom元素为loading提示。
+*  ic-role-loading @可选，定义了该dom元素为loading提示,ajax请求时会显示。
 
 ##js接口
 有[ic-form-submit]属性的元素会有一个icVerify方法，用于表单字段校验。
 校验通过返回1，失败返回0；
 ```javascript
 var isOk = $('[ic-form-submit=login]').icVerify();
+
 //自定义验证规则
-brick.config.set('ic-form.rule', {a:/\d{6}});
+brick.set('ic-form.rule',{
+           code:/\d{6}/,
+           f: function(input){
+               if(!input) return '表单字段f不能为空。';
+               if(input === 'js') return true;
+               return '提示：必须输入js';
+           }
+    });
 ```
 
 
