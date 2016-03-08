@@ -16,7 +16,7 @@ brick是一个轻量级前端开发框架，基于jQuery(或zepto)和underscore�
 2.尽量解耦js行为与css样式。
 虽然已经存在众多的UI组件，但是其使用便捷性及移植性并不好。
 譬如虽然jQuery提供了jQuery UI，但实际项目开发中，很少有人会直接使用jQuery UI的样式，很多时间精力花费在样式的修改上。
-brick一开始就考虑到这点，通过指令的形式提供基本的js行为，用户可以随意定义模板及样式；
+考虑到这点，通过指令的形式提供基本的js行为，用户可以随意定义模板及样式；
 
 #ToDo 示例
 <a href="http://julienedies.github.io/brick/public/example/todo.html" target="_blank">http://julienedies.github.io/brick/public/example/todo.html<a/>
