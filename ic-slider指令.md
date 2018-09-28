@@ -1,4 +1,4 @@
-##使用
+### 使用
 ```html
     <div style="width:560px;height: 350px;" ic-slider="a" ic-slider-interval="4000">
     <ul ic-role-slider-view>
@@ -44,21 +44,21 @@
 ```
 <a href="http://julienedies.github.io/brick/public/example/slider.html" target="_blank">查看example</a>
 
-##相关选项
+### 相关选项
 *  ic-slider-interval  - 定义slider自动切换间隔。如果没有定义此选项，则slider不会自动切换。
 *  ic-slider-direction  - 定义slider切换方向，可选，设为1，则slider切换方向为上下切换。
 
-##相关dom元素选项
+### 相关dom元素选项
 *  ic-role-slider-view - 定义所属dom元素为slide视图容器。
 *  ic-role-slider-item -  定义所属dom元素为slider切换项。
 *  ic-role-slider-prev - 定义所属dom元素为向前切换按钮。
 *  ic-role-slider-next - 定义所属dom元素为向后切换按钮。
 *  ic-role-slider-pagination - 定义所属dom元素为分页按钮。
 
-##js接口
+### js接口
 无。
 
-##事件
+### 事件
 每当分页项发生改变，会触发ic-slider.change事件。
 ```javascript
 $('[ic-slider=a]').on('ic-slider.change',function(e, msg){
@@ -67,5 +67,5 @@ $('[ic-slider=a]').on('ic-slider.change',function(e, msg){
 });
 ```
 
-##样式
+### 样式
 被激活的分页项对应的ic-role-slider-pagination dom元素默认会被添加active类；
