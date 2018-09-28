@@ -39,8 +39,8 @@
 *  ic-view-ani-id - 可选，定义转场动画id，(1-67,可选),大于67，则为随机动画；无定义，默认为9；```可以通过brick.config.set('view.aniId',39)```设置默认动画
 *  ic-active  - 默认激活视图。
 
-##相关dom元素选项
-*  ic-view-stage  - 可选，定义dom为ic-view元素容器，主要用于实现3d动画效果。
+#### 相关dom元素选项
+*  ic-view-stage  - 可选，ic-view指令dom父元素上使用. 定义dom为ic-view元素容器，主要用于实现3d动画效果。
 
 
 ### js接口
@@ -62,5 +62,5 @@ $('[ic-view=2]').on('ic-view.active', function(e, msg){
 
 ```
 
-##样式
+### 样式
 相关css：[https://github.com/Julienedies/brick/blob/master/css/ic-view.scss](https://github.com/Julienedies/brick/blob/master/css/ic-view.scss)
