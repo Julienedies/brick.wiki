@@ -1,6 +1,6 @@
 
 
-##1. 自动启动
+### 1. 自动启动
 
 页面引入brick后，默认brick会在jquery的domready事件回调里通过一个setTimeout启动，这样做主要是为了能够在brick运行前，对brick做一些配置。
 
@@ -15,7 +15,7 @@
 ```
 
 
-##2. 手动启动
+### 2. 手动启动
 禁止brick自动启动。
 ```javascript
 brick.set('bootstrap.auto', false);
@@ -30,7 +30,7 @@ $.get('url').done(function(data){
 });
 ```
 
-##3. 运行
+### 3. 运行
 brick启动之后，会根据```bootstrap```方法传入的dom节点（默认为```document.body```）做为根节点，递归遍历该节点及其所有子节点。遍历节点时会读取当前节点的attributes,以属性名为key读取指令集，如果有对应的指令函数，则执行该指令函数，并传入封装为jQuery对象的当前节点做为参数。[详见代码](https://github.com/Julienedies/brick/blob/master/src/compile.js)
 ```html
 <html>
