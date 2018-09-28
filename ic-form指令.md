@@ -1,4 +1,4 @@
-##使用
+### 使用
 ```html
 <section ic-ctrl="loginCtrl">
 
@@ -82,10 +82,10 @@
 ```
 <a href="http://julienedies.github.io/brick/public/example/form.html" target="_blank">查看example</a>
 
-##相关选项
+### 相关选项
 ic-form @定义了一个dom元素为表单widget容器。
 
-##相关dom元素选项
+### 相关dom元素选项
 *  ic-form-field @定义了该dom元素为一个表单字段。
 *  ic-field-rule @定义了表单字段的验证规则。可选的值有预设的关键字，正则，函数调用,并且可以使用||和&&语法。
 *  ic-field-err-tip @定义了表单字段验证失败提示文字
@@ -107,7 +107,7 @@ ic-form @定义了一个dom元素为表单widget容器。
 
 *  ic-role-loading @可选，定义了该dom元素为loading提示,ajax请求时会显示。
 
-##js接口
+### js接口
 有[ic-form-submit]属性的元素会有一个icVerify方法，用于表单字段校验。
 校验通过返回1，失败返回0；
 ```javascript
@@ -133,7 +133,7 @@ $.fn.icClearLoading = function(){
 ```
 
 
-##事件
+### 事件
 
 ```javascript
 //表单验证失败会在ic-form元素上面触发ic-form.error事件，验证失败的ic-form-field元素会触发ic-form-field.error事件，验证通过会触发ic-form-field.ok事件，可以自定义事件处理函数
@@ -148,5 +148,5 @@ $('[ic-form-field=password]').on('ic-form-field.error', function(e, msg){
 
 ```
 
-##样式
+### 样式
 有ic-form-field-err-tip属性的dom元素会在相关的表单字段验证失败后添加error类。
