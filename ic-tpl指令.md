@@ -38,6 +38,8 @@
 以上html代码定义了一个名为list的模板，该模板被存储在brick中，可以通过brick.getTpl('list')取得。
 
 <a href="http://julienedies.github.io/brick/public/example/tpl.html" target="_blank">查看example</a>
+## 注意:
+绑定ic-tpl指令的dom元素,尽量避免再绑定其它指令,其它指令可以绑定在父元素上或子元素上,否则指令可能会重复多次执行或遗漏执行. 
 
 ##相关选项
 {{}} 所有双大括号里面的代码都会被转为js表达式；
