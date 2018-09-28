@@ -1,4 +1,4 @@
-##使用
+### 使用
 ```html
 <div ic-ctrl="mainCtrl">
      <button class="btn icon icon-add" 
@@ -13,7 +13,7 @@
 ```
 <a href="http://julienedies.github.io/brick/public/example/ajax.html" target="_blank">查看example</a>
 
-##相关选项
+### 相关选项
 * ic-ajax #为该dom元素绑定ajax行为，默认通过click事件触发；
 * ic-submit-action #定义ajax请求url地址；
 * ic-submit-method #定义ajax请求类型，get,post,默认为post；可选；
@@ -26,10 +26,10 @@
 
 note:所有回调函数会跟据名字从所属最近的控制器、父级控制器、全局命名空间依次查找。
 
-##相关dom元素选项
+### 相关dom元素选项
 ic-role-loading  #声明该dom元素为ajax请求时显示的loading元素。
 
-##js接口
+### js接口
 ```javascript
 //触发该dom元素上绑定的ajax行为；
 $('[ic-ajax=x]').icAjax();  
@@ -39,8 +39,8 @@ $('[ic-ajax=x]').icAjax({disabled:true});
 $('[ic-ajax=x]').icAjax({data:{x:1}}); 
 ```
 
-##事件
+### 事件
 无。
 
-##样式
+### 样式
 无。
