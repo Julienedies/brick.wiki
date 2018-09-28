@@ -1,4 +1,4 @@
-##brick的组织和结构
+## brick的组织和结构
 brick使用[fis](https://github.com/fex-team/fis)作为项目构建工具，```__inline```是fis中嵌入代码的语法。
 
 [代码组织和结构](https://github.com/Julienedies/brick/blob/master/brick.mobile.js)
