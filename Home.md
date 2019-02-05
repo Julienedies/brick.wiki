@@ -19,7 +19,7 @@ brick是一个轻量级前端开发框架，基于jQuery(或zepto)和underscore�
 考虑到这点，通过指令的形式提供基本的js行为，用户可以随意定义模板及样式；
 
 ### ToDo 示例
-<a href="http://julienedies.github.io/brick/public/example/todo.html" target="_blank">http://julienedies.github.io/brick/public/example/todo.html<a/>
+<a href="https://julienedies.github.io/brick/public/example/todo/index.html" target="_blank">https://julienedies.github.io/brick/public/example/todo/index.html<a/>
 
 ### 相关概念
 
@@ -43,6 +43,8 @@ brick.services.reg('stocksModel', function(){
 控制器本质就是一个函数。作用的话比较像mvc里的c。定义一个控制器的同时，也即声明了一个作用域对象。该作用域对象在控制器初始化时作为实参被注入，对应于形参scope。使用<code>brick.controllers.reg</code>方法定义并注册一个控制器。控制器的定义需要必须的两个参数，控制器id，控制器Factory function，可选的控制器配置。例如：
 ```javascript
 brick.controllers.reg('demoCtrl',function(scope, stocksModel){
+  console.log(this === scope) // true
+  console.log(stocksModel === brick.services.get('stocksModel')) // true
   scope.name = 'me';
   scope.getTimestamp = function(){return +new Date};
 },{depend:['stocksModel']});
